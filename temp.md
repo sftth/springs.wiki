@@ -22,7 +22,8 @@ https://join.slack.com/t/gcplgcnsteche-k171499/shared_invite/zt-qtmh7fw6-JsjKJY7
       1) Cloud OnAir (기본과정, https://cloudonair.withgoogle.com/korea)
       2) Google CE-led Workshops (중급과정, https://cloudonair.withgoogle.com/gcp-workshop)
       3) Study Jam Program 등록 (신청은 Application Development, 내용은 Qwiklabs참조)
-
+        Application Development: https://docs.google.com/forms/d/e/1FAIpQLSdpbCpcpQw8GKFlZ1jh1vqocvbCDlTes5KHvWDs5gl_6AdfIQ/viewform
+        Qwiklabs: https://www.qwiklabs.com/catalog?keywords=&locale=&cloud%5B%5D=GCP&format%5B%5D=quests&level%5B%5D=any&duration%5B%5D=any&modality%5B%5D=any&language%5B%5D=any
    - 상기 1),2)번 On-Line과정과 3)번 Study Jam(Qwiklabs)과정을 병행하여 진행하시면 효과가 높습니다.
    - Study Jam Program은 6/1~6/6일간만 신청가능하며, 이 기간에 신청 못하시면 다음달까지 기다리셔야 
      하므로 꼭 기간내 신청하여 주십시요
