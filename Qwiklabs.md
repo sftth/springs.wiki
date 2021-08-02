@@ -11,8 +11,10 @@
 Qwiklabs(실습)쿠폰을 활용해 Google Cloud의 기술을 온라인 자가 학습하시는 프로그램 입니다.
 한 달 동안 원하시는 시간에 자유롭게 실습을 진행하시면 됩니다.
 *자세한 등록 방법은 Qwiklabs 쿠폰 등록 방법(클릭)에서 확인하실 수 있습니다.
+https://docs.google.com/presentation/d/16VPNaUjQPIvk_4qQ6kuK3OXzs34zbP2tqrNuKcZ4qC0/edit?usp=sharing
+
 * Cloud Study Jam 참가자 안내사항과 수료 조건은 링크를 클릭하여 확인하실 수 있습니다.
- 
+https://docs.google.com/presentation/d/1vmy9N41dX4zB4gx2sPSGHDsfTG_HKqmY8m92215D6eI/edit?usp=sharing
 참가자분들의 너른 양해 부탁드립니다 :)
 감사합니다.
 구글 클라우드 마케팅 팀 드림.
