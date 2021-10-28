@@ -14,6 +14,10 @@ Deploy 서버 IP – 10.244.252.24 ( root / Passw0rd )
 -	http://10.244.252.25/auth/login/?next=/ 
 -	Project Name : CTAS-Cloud-DEV
 
+
+
+https://us02web.zoom.us/j/9563437865?pwd=c0pQWG9Qdlc4bDhvb3lqczhJa09Zdz09
+
 6.	Kubernetes CI/CD 환경 접속
  
 
